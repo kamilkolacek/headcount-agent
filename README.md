@@ -27,4 +27,4 @@ claude
 ## Related
 
 Part of a suite of Finance / FP&A agent systems. See also:
-- [close-system](https://github.com/t4hdqm4ckx-cell/close-system) — month-end close automation
+- [close-system](https://github.com/kamilkolacek/close-system) — month-end close automation

@@ -10,7 +10,7 @@
 
 Open these tabs in advance. Do not navigate during the demo.
 
-1. GitHub repo — `https://github.com/t4hdqm4ckx-cell/headcount-agent`
+1. GitHub repo — `https://github.com/kamilkolacek/headcount-agent`
 2. Headcount Forecast Claude Project — prompt pre-typed, not yet sent
 3. Compensation Analysis Claude Project — prompt pre-typed, not yet sent
 4. `outputs/2026-11/headcount-forecast/` reference output in the repo

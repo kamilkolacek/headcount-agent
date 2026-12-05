@@ -198,4 +198,4 @@ The prospect's question will be "can this connect to our Workday?" — that is t
 
 ## 10. Related systems
 
-- [close-system](https://github.com/t4hdqm4ckx-cell/close-system) — month-end close automation. People cost variances in the close system (e.g., Engineering salaries above budget) can be explained by findings from this system.
+- [close-system](https://github.com/kamilkolacek/close-system) — month-end close automation. People cost variances in the close system (e.g., Engineering salaries above budget) can be explained by findings from this system.
