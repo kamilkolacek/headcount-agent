@@ -10,6 +10,7 @@ Versioning follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 ## [Unreleased]
 
 ### Added
+- **Step-by-step video:** `media/Headcount Agent Step-by-Step Video.mp4`, a 72-second time-lapse of a November 2026 run through four mock source systems on the sample data, linked from the README.
 - **Client docs:** `client docs/` with an executive memo, a controls and risk memo, a 9-slide board presentation, a 2-page people cost dashboard, an 11-slide client pitch deck and an overview and instructions guide, as PDF, Markdown and PowerPoint. Figures recomputed from the sample workbook for November 2026.
 
 ---
