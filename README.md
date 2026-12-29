@@ -9,6 +9,10 @@ and is the hardest line item to forecast accurately. This system surfaces
 variances, flags pipeline risk, and identifies comp outliers before they
 become budget problems.
 
+## Step-by-step video
+
+[Headcount Agent Step-by-Step Video.mp4](media/Headcount%20Agent%20Step-by-Step%20Video.mp4) is a 72-second time-lapse of one November 2026 run on the sample data. A green cursor opens each source in turn (people system, budget workbook, recruiting tracker, HR data warehouse), then the agent builds the headcount bridge, applies `config/thresholds.yaml` and holds its drafts for approval. The source screens are generic mock-ups built from the sample data, and employee IDs and pay stay off screen.
+
 ## Agents
 
 | Agent | Status |
