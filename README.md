@@ -24,6 +24,10 @@ cd headcount-agent
 claude
 ```
 
+## Client docs
+
+[`client docs/`](client%20docs/) holds consulting materials built from the sample workbook, each as a PDF: an executive memo to the CFO and Chief People Officer, a controls and risk memo, a board presentation, a two-page people cost dashboard, a client pitch deck with a 4-week pilot, and an overview and instructions guide. The decks are also editable PowerPoint.
+
 ## Related
 
 Part of a suite of Finance / FP&A agent systems. See also:

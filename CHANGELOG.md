@@ -9,6 +9,9 @@ Versioning follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+### Added
+- **Client docs:** `client docs/` with an executive memo, a controls and risk memo, a 9-slide board presentation, a 2-page people cost dashboard, an 11-slide client pitch deck and an overview and instructions guide, as PDF, Markdown and PowerPoint. Figures recomputed from the sample workbook for November 2026.
+
 ---
 
 ## [0.3.0] — 2026-05-28
