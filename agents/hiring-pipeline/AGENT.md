@@ -147,4 +147,4 @@ report to outputs/2026-11/hiring-pipeline/
 
 ## Versioning
 
-v0.1.0 — initial build. Dataset contains two embedded findings for this agent: Findings 2 (three Engineering roles past target start, $720K combined exposure) and Finding 6 (Sales AE 45 days past target, commission plan unassigned).
+v0.1.0 — initial build. Dataset contains two embedded findings for this agent: Findings 2 (three Engineering roles past target start, $720K combined exposure) and Finding 6 (Sales AE 46 days past target, commission plan unassigned).

@@ -13,14 +13,7 @@ Six pieces for taking the headcount and people cost agents to a client, a CFO or
 
 Documents 1, 3 and 4 are written as if for the fictional Lumina Streaming Co. at Nov 30, 2026. Every figure was recomputed from the sample workbook that [`scripts/build_headcount_dataset.py`](../scripts/build_headcount_dataset.py) builds, using the methods in the agent and skill files and the thresholds in [`config/thresholds.yaml`](../config/thresholds.yaml). The agents have no calculation code of their own, so the figures are the method applied to the sample, not a saved agent run.
 
-Where the recomputed figures differ from the reference outputs in [`outputs/`](../outputs/) or from the notes in the workbook, these documents use the recomputed ones:
-
-- **Jan to Nov actual cost** totals $46,995,000; the reference forecast memo's table shows $47,995,000, though its full-year total of $51,270,000 matches.
-- **Content attrition** is 31.6% of average headcount for November; the workbook notes cite 36% annualised.
-- **REQ-102** is 60 days past its Oct 1 target at Nov 30; the workbook stores 61.
-- **Sensitivities** price one month at each department's November cost per person, so they differ slightly from the reference memo's.
-- **Marketing** is over budget for the first time in November, not the second, so it is Clean and on watch.
-- **The below-band G&A salary** is above the market 25th percentile and below the median, not below the 25th percentile.
+The reference outputs in [`outputs/`](../outputs/) and the notes in the workbook builder were corrected to match these recomputed figures (Jan to Nov actual cost $46,995,000, REQ-102 at 60 days past target, Content attrition at 31.6% of average headcount, Marketing over budget for the first time in November, and the sensitivities priced the same way). The compensation agent and skill examples now also show the below-band G&A salary as above the market 25th percentile and below the median. One rounding difference remains: these documents round the sensitivities to the nearest $1,000, while the forecast memo shows the REQ-102 and REQ-104 case to the dollar ($320,521).
 
 The sample's cost lines do not reconcile to its roster: 77 salaries at the 1.25 loading factor come to $1.68M a month against $4.28M recorded. These documents use the recorded figures and say so. The board deck and dashboard show pay exceptions as counts only, in line with the repository's privacy rules.
 

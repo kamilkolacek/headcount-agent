@@ -95,12 +95,12 @@ Note: Emp ID only — no names, no dollar amounts in the shareable version.
   "result": {
     "snapshot_date": "2026-11-30",
     "entity": "LuminaUS",
-    "total_employees_reviewed": 80,
-    "in_band": 77,
+    "total_employees_reviewed": 77,
+    "in_band": 74,
     "above_band": 2,
     "below_band": 1,
     "above_market_p75": 0,
-    "below_market_p25": 1
+    "below_market_p25": 0
   },
   "exceptions": [
     {

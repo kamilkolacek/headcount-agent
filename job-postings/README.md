@@ -19,11 +19,11 @@ python scripts/build_job_postings.py
 | Req ID | Title | Dept | Entity | Level | Status |
 |---|---|---|---|---|---|
 | REQ-101 | Software Engineer | Engineering | LuminaUS | L2 | Urgent — 90 days open |
-| REQ-102 | Senior Software Engineer | Engineering | LuminaUS | L3 | Urgent — 61 days open |
+| REQ-102 | Senior Software Engineer | Engineering | LuminaUS | L3 | Urgent — 60 days past target start |
 | REQ-103 | Software Engineer — ML Platform | Engineering | LuminaUS | L2 | Urgent — 46 days open |
 | REQ-104 | Engineering Manager — Security | Engineering | LuminaUS | L4 | Active |
 | REQ-105 | Senior Software Engineer — Data Platform | Engineering | LuminaUS | L3 | Active |
-| REQ-201 | Account Executive | Sales | LuminaUS | L2 | Urgent — 45 days open |
+| REQ-201 | Account Executive | Sales | LuminaUS | L2 | Urgent — 46 days past target start |
 | REQ-202 | Senior Account Executive — Enterprise | Sales | LuminaUS | L3 | Active |
 | REQ-301 | FP&A Analyst | G&A | LuminaUS | L2 | Active |
 | REQ-302 | Senior HR Manager | G&A | LuminaUS | L3 | Active |

@@ -51,9 +51,9 @@ One band coverage gap was identified in Sales (L2 SDR mapped to AE band). This i
 | Department | n | Avg Compa-Ratio | Range | In-Band Count | Exceptions |
 |---|---|---|---|---|---|
 | Engineering | 30 | 1.01 | 0.98–1.05 | 30 | — |
-| G&A | 15 | 0.97 | 0.82–1.05 | 14 | 1 below band |
+| G&A | 15 | 0.98 | 0.82–1.05 | 14 | 1 below band |
 | Sales | 14 | 0.98 | 0.98–1.02 (excl. SDR) | 13 | SDR coverage gap |
-| Marketing | 10 | 1.05 | 0.97–1.22 | 8 | 2 above band |
+| Marketing | 10 | 1.06 | 0.97–1.22 | 8 | 2 above band |
 | Content | 8 | 1.00 | 0.98–1.03 | 8 | — |
 
 Engineering, Content, and Sales (excl. SDR) are well-centered on their midpoints. The G&A and Marketing exceptions are detailed in Sections 3 and 4.

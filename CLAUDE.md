@@ -161,8 +161,8 @@ Eight sheets: `README`, `Headcount_Roster`, `Prior_Roster`, `Headcount_Budget`, 
 | 2 | Three Engineering open roles > 30 days past target start, $720K exposure | Hiring Pipeline | Open_Pipeline |
 | 3 | Two Marketing Managers paid > 15% above comp band midpoint | Comp Analysis | Headcount_Roster, Comp_Bands |
 | 4 | One G&A Finance Analyst paid 18% below band midpoint | Comp Analysis | Headcount_Roster, Comp_Bands |
-| 5 | Content team: 3 departures in November, annualised attrition 36% | Headcount Forecast | Prior_Roster, Attrition_Log |
-| 6 | Sales AE open role 45 days past target, commission plan not assigned | Hiring Pipeline | Open_Pipeline |
+| 5 | Content team: 3 departures in November, 31.6% monthly attrition (3 of 9.5 average) | Headcount Forecast | Prior_Roster, Attrition_Log |
+| 6 | Sales AE open role 46 days past target, commission plan not assigned | Hiring Pipeline | Open_Pipeline |
 
 **Phase 2 (client deployment):** replace the synthetic workbook with MCP connectors:
 - Workday / BambooHR / Rippling → live roster and org data
