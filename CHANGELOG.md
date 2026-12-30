@@ -13,6 +13,11 @@ Versioning follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 - **Step-by-step video:** `media/Headcount Agent Step-by-Step Video.mp4`, a 72-second time-lapse of a November 2026 run through four mock source systems on the sample data, linked from the README.
 - **Client docs:** `client docs/` with an executive memo, a controls and risk memo, a 9-slide board presentation, a 2-page people cost dashboard, an 11-slide client pitch deck and an overview and instructions guide, as PDF, Markdown and PowerPoint. Figures recomputed from the sample workbook for November 2026.
 
+### Fixed
+- Reference outputs now match the sample workbook: forecast memo Jan to Nov actual cost $46,995,000 (was $47,995,000), REQ-102 at 60 days past target (was 61), Marketing over budget for the first time in November, the Engineering over-plan build dated from the budget sheet, sensitivities priced at budgeted base × 1.25 and November cost per person, Content attrition about 16 times the trigger (was seventeen); comp memo department averages G&A 0.98 and Marketing 1.06
+- Workbook builder notes: 77 current roster records, Content attrition 31.6% of average headcount (was "annualised 36%"), REQ-102 60 days and REQ-201 46 days past target
+- Compensation agent and skill examples: 77 reviewed, 74 in band, the below-band G&A salary above market P25
+
 ---
 
 ## [0.3.0] — 2026-05-28

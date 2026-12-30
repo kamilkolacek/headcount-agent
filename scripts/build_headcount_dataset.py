@@ -79,7 +79,7 @@ rows = [
     ('Scope', 'LuminaUS employee detail. EMEA and APAC at summary level in budget sheet.'),
     ('', ''),
     ('Sheets', ''),
-    ('  Headcount_Roster', 'Current (Nov-26) LuminaUS employees — 80 records across 5 departments'),
+    ('  Headcount_Roster', 'Current (Nov-26) LuminaUS employees — 77 records across 5 departments'),
     ('  Prior_Roster', 'Oct-26 snapshot — includes 3 employees who departed in November'),
     ('  Headcount_Budget', 'Monthly headcount count and cost budget by department, full year FY2026'),
     ('  Open_Pipeline', 'Open requisitions as of Nov 30, 2026 — 15 open roles'),
@@ -92,8 +92,8 @@ rows = [
     ('  2', 'Three open Engineering roles with target start dates > 30 days past — budget exposure $720K'),
     ('  3', 'Two Marketing managers paid > 15% above comp band midpoint (out-of-band high)'),
     ('  4', 'One Finance analyst paid 18% below comp band midpoint (out-of-band low)'),
-    ('  5', 'Content team: 3 departures in November — annualised attrition 36%, above 2%/month flag'),
-    ('  6', 'Sales: 1 open AE role 45 days past target start, commission plan not yet assigned'),
+    ('  5', 'Content team: 3 departures in November — 31.6% of average headcount in one month, far above the 2%/month flag'),
+    ('  6', 'Sales: 1 open AE role 46 days past target start, commission plan not yet assigned'),
     ('', ''),
     ('Privacy rules', 'Never surface individual salaries in shared outputs. Aggregate to department level.'),
     ('Approval rule', 'All proposed comp adjustments require HR and Controller approval before actioning.'),
@@ -325,13 +325,13 @@ for c,(h,w) in enumerate(zip(pipe_headers,pipe_widths),start=1): hdr(ws,1,c,h,w)
 pipeline = [
     # Engineering — 3 flagged past target start ← FINDING 2
     ('REQ-101','Engineering','L2','Software Engineer','LuminaUS',date(2026,7,1),date(2026,9,1),90,178000,'Interviewing','EMP-1006','FINDING 2 — 90 days past target start'),
-    ('REQ-102','Engineering','L3','Sr Software Engineer','LuminaUS',date(2026,8,1),date(2026,10,1),61,220000,'Offer Extended','EMP-1007','FINDING 2 — 61 days past target start'),
+    ('REQ-102','Engineering','L3','Sr Software Engineer','LuminaUS',date(2026,8,1),date(2026,10,1),60,220000,'Offer Extended','EMP-1007','FINDING 2 — 60 days past target start'),
     ('REQ-103','Engineering','L2','Software Engineer','LuminaUS',date(2026,9,1),date(2026,10,15),46,176000,'Sourcing','EMP-1008','FINDING 2 — 46 days past target start'),
     # Engineering — on track
     ('REQ-104','Engineering','L4','Eng Manager, Security','LuminaUS',date(2026,10,15),date(2026,12,1),0,265000,'Final Interviews','EMP-1002','On track'),
     ('REQ-105','Engineering','L3','Sr Software Engineer','LuminaUS',date(2026,11,1),date(2027,1,15),0,222000,'Sourcing','EMP-1003','On track'),
     # Sales — 1 flagged ← FINDING 6
-    ('REQ-201','Sales','L2','Account Executive','LuminaUS',date(2026,9,15),date(2026,10,15),46,82000,'Offer Stage','EMP-3002','FINDING 6 — 45 days past target, commission plan not assigned'),
+    ('REQ-201','Sales','L2','Account Executive','LuminaUS',date(2026,9,15),date(2026,10,15),46,82000,'Offer Stage','EMP-3002','FINDING 6 — 46 days past target, commission plan not assigned'),
     ('REQ-202','Sales','L3','Sr Account Executive','LuminaUS',date(2026,11,1),date(2027,1,1),0,104000,'Sourcing','EMP-3003','On track'),
     # G&A
     ('REQ-301','G&A','L2','FP&A Analyst','LuminaUS',date(2026,10,1),date(2026,12,1),0,102000,'Interviewing','EMP-2006','On track'),
@@ -460,7 +460,7 @@ for c,(h,w) in enumerate(zip(att_headers,att_widths),start=1): hdr(ws,1,c,h,w)
 
 attrition = [
     # November — Content team 3 departures ← FINDING 5
-    ('EMP-5009','Content','L3','Sr Content Manager','LuminaUS',date(2026,11,7),'Voluntary','New opportunity — competitor',True,'FINDING 5 — 1 of 3 Nov Content departures. Annualised rate 36%'),
+    ('EMP-5009','Content','L3','Sr Content Manager','LuminaUS',date(2026,11,7),'Voluntary','New opportunity — competitor',True,'FINDING 5 — 1 of 3 Nov Content departures. Monthly rate 31.6% of average headcount'),
     ('EMP-5010','Content','L2','Content Associate','LuminaUS',date(2026,11,14),'Voluntary','Personal reasons',False,'FINDING 5 — 2 of 3 Nov Content departures'),
     ('EMP-5011','Content','L2','Content Coordinator','LuminaUS',date(2026,11,21),'Voluntary','Returning to school',False,'FINDING 5 — 3 of 3 Nov Content departures. Trigger: >2% monthly'),
     # October

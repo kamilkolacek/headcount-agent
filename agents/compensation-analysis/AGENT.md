@@ -90,12 +90,12 @@ For each exception group, propose one of:
   "result": {
     "snapshot_date": "2026-11-30",
     "entity": "LuminaUS",
-    "total_employees_reviewed": 80,
-    "in_band": 77,
+    "total_employees_reviewed": 77,
+    "in_band": 74,
     "above_band": 2,
     "below_band": 1,
     "above_market_p75": 0,
-    "below_market_p25": 1,
+    "below_market_p25": 0,
     "attrition_comp_linked": 1,
     "memo_path": "outputs/2026-11/compensation-analysis/2026-11_LuminaUS_CompReview_v1_memo.md",
     "exceptions_path": "outputs/2026-11/compensation-analysis/2026-11_LuminaUS_CompExceptions_v1.xlsx"
@@ -119,7 +119,7 @@ For each exception group, propose one of:
       "role_category": "Finance / HR Analyst",
       "count": 1,
       "avg_compa_ratio": 0.82,
-      "proposed_action": "HR to review — below band, potential retention risk. Also below market P25."
+      "proposed_action": "HR to review — below band, potential retention risk. Above market P25, below the median."
     }
   ],
   "_metadata": {
@@ -157,4 +157,4 @@ Note: outputs are HR-restricted.
 
 ## Versioning
 
-v0.1.0 — initial build. Dataset contains two embedded findings for this agent: Finding 3 (two Marketing Managers above band, avg compa-ratio 1.20) and Finding 4 (one G&A Finance Analyst below band, compa-ratio 0.82, also below market P25).
+v0.1.0 — initial build. Dataset contains two embedded findings for this agent: Finding 3 (two Marketing Managers above band, avg compa-ratio 1.20) and Finding 4 (one G&A Finance Analyst below band, compa-ratio 0.82, above market P25 but below the median).
